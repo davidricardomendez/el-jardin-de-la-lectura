@@ -239,5 +239,15 @@
     "round": 3,
     "turn": 21,
     "cover": "assets/cover-24.jpg"
+  },
+  {
+    "title": "Crash",
+    "authors": [
+      "J. G. Ballard"
+    ],
+    "member": "Alberto",
+    "round": 3,
+    "turn": 22,
+    "cover": "assets/cover-25.jpg"
   }
 ]

@@ -1,8 +1,18 @@
 # El jardín de la lectura — copia original para GitHub Pages
 
-Esta carpeta parte del código original de la versión 3 del Site, con las portadas ordenadas de forma continua por rondas: 8, 11 y 5 obras. No requiere reconstrucción ni instalación.
+Esta carpeta parte del código original de la versión 3 del Site, con las portadas ordenadas de forma continua por rondas: 8, 11 y 6 obras. No requiere reconstrucción ni instalación.
 
-Actualización del 6 de octubre de 2026: añadido «El espejo del cerebro», de Nazareth Castellanos, propuesto por Carba en la tercera ronda (turno 21). El catálogo contiene 24 obras o textos.
+Actualización del 6 de octubre de 2026: añadido «El espejo del cerebro», de Nazareth Castellanos, propuesto por Carba en la tercera ronda (turno 21). 
+
+Actualización del 28 de diciembre de 2026: añadido «Crash», de J. G. Ballard, propuesto por Alberto en la tercera ronda (turno 22). El catálogo contiene 25 obras o textos, ahora en `libros.js`, y se ha reorganizado el código.
+
+## Añadir un libro
+
+1. Sube la portada a `assets/`, por ejemplo `cover-26.jpg`.
+2. En `libros.js`, copia el último bloque, pégalo al final y cambia los datos. Sin imagen, deja `portada: ''` y se mostrará una portada tipográfica.
+3. En `index.html`, aumenta el número de `libros.js?v=2` para que los navegadores carguen la versión nueva.
+
+Autores, miembros, filtros y totales se calculan solos.
 
 ## Publicar
 
@@ -26,17 +36,16 @@ Abre `index.html` en un navegador con JavaScript habilitado. También puedes ser
 ## Archivos
 
 - `index.html`: estructura y textos fijos.
-- `style.css`: CSS original completo.
-- `app.js`: catálogo, generación de galerías, autores, miembros y filtros.
-- `assets/`: 24 portadas JPEG y la ilustración botánica WebP.
+- `style.css`: estilos.
+- `libros.js`: catálogo de lecturas.
+- `app.js`: generación de galerías, autores, miembros, filtros y totales.
+- `assets/`: 25 portadas JPEG, la ilustración botánica WebP y la imagen para compartir el enlace.
 - `documentacion/RECONSTRUCCION_COMPLETA.md`: especificación exhaustiva y código íntegro.
 - `documentacion/libros.json`: copia legible del catálogo; informativa, no cargada por la web.
 - `documentacion/imagenes.json`: procedencia, dimensiones y huellas de portadas.
 - `documentacion/SHA256SUMS.txt`: huellas de los archivos de la web.
 
 No hay React, paquetes npm, compilación, backend, base de datos, APIs ni fuentes remotas. Las rutas de recursos son relativas, aptas para un sitio publicado en una subcarpeta de GitHub Pages.
-
-La web conserva una integración opcional de solo lectura con `document.modelContext`. Se detecta antes de usarla y no necesita ChatGPT ni conexión a Sites; en navegadores sin soporte se omite. Puede quitarse la última línea de `app.js` sin cambiar la apariencia ni los filtros.
 
 ## Documentación oficial de publicación
 

@@ -40,8 +40,8 @@
     "source_width": 250,
     "source_height": 386,
     "width": 250,
-    "height": 386,
-    "sha256": "30f774708741d0ddc54de915a2de72f9e8fdb52e83691472fcd725ed7a3829d2"
+    "height": 380,
+    "sha256": "8a9208d171567d814af7269a9bb051770d9781ff075921d1068963ac778480c1"
   },
   {
     "title": "En el camino",
@@ -163,8 +163,8 @@
     "source_width": 250,
     "source_height": 386,
     "width": 250,
-    "height": 386,
-    "sha256": "4c0eb94c37dfb279270e8b859779d805d82a34ae1c8c615c07c65a018677a1e1"
+    "height": 382,
+    "sha256": "480037fbd32c808b2e07359cf4a97fe1930da5f03b06e1e63a7570941758586e"
   },
   {
     "title": "Atrapa al pez dorado",
@@ -175,8 +175,8 @@
     "source_width": 250,
     "source_height": 386,
     "width": 250,
-    "height": 386,
-    "sha256": "194e5baf59731592cdb39a26520c1fa6457589c559a77e96fd21638c762a46fe"
+    "height": 379,
+    "sha256": "706df78f17d5ca6c5599ce3116413e4b2cbd15a44c72b8da7d041db29c1b8c86"
   },
   {
     "title": "Cartas a un joven poeta",
@@ -252,8 +252,8 @@
     "source_width": 250,
     "source_height": 386,
     "width": 250,
-    "height": 386,
-    "sha256": "cbf7ce08936b34fab6645b021cd1fe7dbb4a0bd8721281dc2735f36ba6aa1123"
+    "height": 380,
+    "sha256": "a0efc62664e4ceff29d3cd96398a0ca261145ed942fb97c99f1ac5126f7d2979"
   },
   {
     "title": "El espejo del cerebro",
@@ -265,5 +265,15 @@
     "width": 399,
     "height": 660,
     "sha256": "18574f0e215b85273f9dbd09697d74986e96891f54fedcb1d69b0c4ac1262c25"
+  },
+  {
+    "title": "Crash",
+    "local_path": "assets/cover-25.jpg",
+    "source_url": "https://www.planetadelibros.com/libro-crash/423524",
+    "source_width": 295,
+    "source_height": 456,
+    "width": 295,
+    "height": 456,
+    "sha256": "33bf0ca76af07fa2aba0bebbd75ed4ecc15641888943941e143aead613d32ab5"
   }
 ]
