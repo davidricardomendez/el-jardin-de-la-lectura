@@ -4,7 +4,6 @@
 
 Exportación de la versión 3 publicada el 22 de septiembre de 2026. Fuente local comprobada: commit `484550200f6b1d9c70152144ae76f86d2742da1c`. El servicio Sites indica versión actual 3 al exportar.
 
-URL de referencia: https://el-jardin-de-la-lectura.xianagarza5.chatgpt.site/
 
 **Sí hay acceso al código original.** Se entrega el HTML, CSS y JavaScript reales, junto con todos los archivos visuales utilizados. No es una aproximación a partir de una captura. No se ha cambiado el diseño para la exportación. Los tres archivos ejecutables y los 24 archivos de imagen son copias byte por byte del directorio publicado `dist/`.
 
